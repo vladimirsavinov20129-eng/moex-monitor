@@ -57,9 +57,12 @@ compile_commands.json
 *.log
 *.bak
 *.swp
+/log.txt
+/prices.json
 
 # vcpkg
 vcpkg_installed/
+.vcpkg-root/
 
 # debug information files
 *.dwo

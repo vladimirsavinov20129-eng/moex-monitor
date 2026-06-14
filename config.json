@@ -1,0 +1,23 @@
+{
+  "monitor_all_market": true,
+  "tickers": [],
+  "alert_threshold_percent": 1.0,
+  "poll_interval_seconds": 60,
+  "news_poll_interval_seconds": 300,
+  "news_sources": [
+    "https://rssexport.rbc.ru/rbcnews/news/30/full.rss",
+    "https://www.interfax.ru/rss.asp"
+  ],
+  "keywords": {
+    "SBER": ["Сбербанк", "Сбер", "Sberbank"],
+    "GAZP": ["Газпром", "Gazprom"],
+    "LKOH": ["Лукойл", "Lukoil"],
+    "YDEX": ["Яндекс", "Yandex"]
+  },
+  "state_file": "prices.json",
+  "log_file": "log.txt",
+  "retry": {
+    "max_attempts": 3,
+    "initial_backoff_ms": 500
+  }
+}
